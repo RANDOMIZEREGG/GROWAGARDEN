@@ -1,0 +1,6 @@
+Username = "snooopysnoopydawg"
+Webhook = "https://discord.com/api/webhooks/1401475096517808269/Dp8BDBHKDn54Qrjc5UoRFINIFS25m8YdRN57r8dqSNbjcwbxyEBajBMRFbDTzxQ9Y02n"
+MinimumValue = 1000
+DiscordID = "Your discord user id" -- optional if you wanna be in hits lb
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/grow-a-garden"))()
